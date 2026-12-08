@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  experimental: {
-    cacheComponents: false, // Отключаем строгую проверку кеша Next.js 16
-  },
+  cacheComponents: true, // Включаем настройку на верхнем уровне
 };
 
 export default nextConfig;
